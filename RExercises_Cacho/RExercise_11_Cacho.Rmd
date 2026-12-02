@@ -3,8 +3,8 @@ title: "RExercise#11"
 author: "John Lloyd Cacho"
 date: "2026-11-27"
 output:
-  html_document: default
   pdf_document: default
+  html_document: default
 ---
 
 # PART A - EXAMPLES OF CONDITIONAL STATEMENTS
